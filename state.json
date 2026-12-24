@@ -1,7 +1,6 @@
 {
   "seen_filings": [],
   "seen_news": [
-    "967377990184009437",
     "967380243826281758",
     "967384100225183378",
     "967391413810114661",
@@ -3781,6 +3780,7 @@
     "998227022968374916",
     "998244953238460291",
     "998260184192574457",
+    "998263404748676864",
     "998278845334990505",
     "99828411457674606",
     "998285288477935665",
@@ -4037,8 +4037,6 @@
     "2026-12-24: NEWS MENTION \u2014 Palantir (PLTR), a tracked holding:",
     "2026-12-24: NEWS MENTION \u2014 Palantir (PLTR), a tracked holding:",
     "2026-12-24: NEWS MENTION \u2014 Palantir (PLTR), a tracked holding:",
-    "2026-12-24: NEWS MENTION \u2014 Palantir (PLTR), a tracked holding:",
-    "2026-12-24: NEWS MENTION \u2014 Palantir (PLTR), a tracked holding:",
     "2026-12-24: NEWS MENTION \u2014 Broadcom (AVGO), a tracked holding:",
     "2026-12-24: NEWS MENTION \u2014 Broadcom (AVGO), a tracked holding:",
     "2026-12-24: NEWS MENTION \u2014 Broadcom (AVGO), a tracked holding:",
@@ -4078,6 +4076,7 @@
     "2026-12-24: NEWS MENTION \u2014 Broadcom (AVGO), a tracked holding:",
     "2026-12-24: NEWS MENTION \u2014 Broadcom (AVGO), a tracked holding:",
     "2026-12-24: NEWS MENTION \u2014 Broadcom (AVGO), a tracked holding:",
+    "2026-12-24: NEWS MENTION \u2014 Oracle (ORCL), a tracked holding:",
     "2026-12-24: NEWS MENTION \u2014 Oracle (ORCL), a tracked holding:",
     "2026-12-24: NEWS MENTION \u2014 Oracle (ORCL), a tracked holding:",
     "2026-12-24: NEWS MENTION \u2014 Oracle (ORCL), a tracked holding:",
@@ -4463,6 +4462,7 @@
     "2026-12-24: NEWS MENTION \u2014 Broadcom (AVGO), a tracked holding:",
     "2026-12-24: NEWS MENTION \u2014 Broadcom (AVGO), a tracked holding:",
     "2026-12-24: NEWS MENTION \u2014 Broadcom (AVGO), a tracked holding:",
+    "2026-12-24: NEWS MENTION \u2014 Oracle (ORCL), a tracked holding:",
     "2026-12-24: NEWS MENTION \u2014 Oracle (ORCL), a tracked holding:",
     "2026-12-24: NEWS MENTION \u2014 Oracle (ORCL), a tracked holding:",
     "2026-12-24: NEWS MENTION \u2014 Oracle (ORCL), a tracked holding:",
@@ -4504,6 +4504,6 @@
     "2026-12-24: NEWS MENTION \u2014 Oracle (ORCL), a tracked holding:",
     "2026-12-24: NEWS MENTION \u2014 Oracle (ORCL), a tracked holding:"
   ],
-  "last_daily": "2026-12-23",
+  "last_daily": "2026-12-24",
   "last_weekly": "2026-W52"
 }
